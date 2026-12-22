@@ -39,7 +39,9 @@ Wait is the game's default, so a new game starts in classic rounds.
 - Time only passes when fighters act, so use Defend to wait
 - Scripted story battles and scripted enemy first strikes run as in the original
 
-![A pincer attack: the enemies take the first round](screenshots/pincer_attack.png)
+![A side attack: your party takes the first round](screenshots/side_attack.png)
+
+![Picking commands while the enemy waits](screenshots/veldt.png)
 
 ## Download and patch
 
@@ -59,7 +61,12 @@ Make a backup of your ROM and your save before patching. Saves from the unpatche
 
 The patched ROM is 4 KB larger than the original. The patch adds its code at the end of the ROM, so it is not made to be combined with other patches that do the same.
 
-![Fighting in the Narshe mines](screenshots/mines.png)
+| | |
+|---|---|
+| ![Battle on the train](screenshots/train.png) | ![Battle in town](screenshots/town.png) |
+| ![Battle on the river](screenshots/river.png) | ![Battle in the factory](screenshots/factory.png) |
+
+Screenshots are from test battles set up with cheats, so the enemies and places may not match the real game.
 
 ## Tested
 
@@ -74,8 +81,6 @@ Tested by script in an emulator (mGBA); a full hand-played run has not been done
 - Active mode matches the original game frame for frame
 
 Not checked one by one: summons, Lore, Desperation Attacks, the Colosseum and timed story battles. Please open an issue if something looks wrong.
-
-![The first boss](screenshots/boss.png)
 
 ## Versions
 
