@@ -86,12 +86,13 @@ Make a backup of your ROM and your save before patching. Saves from the original
 | Battle Window Patch, SNES style | 0.8 / 1.2 | Tested | Tested |
 | Large Font, normal and caps | 4 | Tested | Tested |
 | Font Modification (T.D. Stoneheart) | 2019-08-27 | Tested | - |
-| Font Facelift, slim and thick (FlamePurge) | 0.4 | - | Tested |
+| Font Facelift, slim and thick (FlamePurge) | 0.4 / 0.5 | - | Tested |
 | European Font Enhancement (Sephiroth Crescent) | 0.4 | - | Tested |
 | Original Font (darkvadd7) | 1.0 | - | Tested |
 | Woolsey-Slattery Compromise Patch (Black Telomeres) | 2 | - | Tested |
 | Leveled Out Glitch Fix |  | Tested | Tested |
 | Rage Fix | 1.0 | - | Tested |
+| Block/Dodge/Parry Animation Types Fix (silverd) | 1.0 | Tested | Tested |
 | Tritoch Animation Fix |  | Tested | Tested |
 | Auction Chocobo Fix | 1.1 | Tested | Tested |
 | Border Crossing | 1.0a | Tested | Tested |
@@ -107,6 +108,7 @@ Make a backup of your ROM and your save before patching. Saves from the original
 | Color + Battle Window dialogue style + Sound | Tested | Tested |
 | Color + Battle Window no gradient style + Sound | Tested | Tested |
 | Color + Battle Window battle gradient style + Sound + font (Large Font on USA, Font Facelift slim on Europe) | Tested | Tested |
+| Color + Battle Window battle gradient style + Sound + Font Facelift 0.5 slim + Block/Dodge/Parry Fix | - | Tested |
 | Color + Battle Window battle gradient style + orchestra Sound + Font Facelift slim | - | Tested |
 | Color + Battle Window no gradient style + orchestra Sound | - | Tested |
 | Color + Battle Window SNES style | Tested | Tested |
