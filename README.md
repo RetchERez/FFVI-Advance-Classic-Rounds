@@ -171,11 +171,11 @@ Screenshots are from test battles set up with cheats, so the enemies and places 
 | USA ROM before patching | `D708F5AB` | `1310f2ad3c13f5446cf6c43d01d48aad640d6b8a4fbba2b92c776f4f6d90e6ff` |
 | USA ROM after patching | `3D1D6794` | `f816f3b342020add564649adb7a731668b0ba085b2955056113104185d00eb57` |
 | `FFVI_Adv_USA_Classic_Rounds_v1.1.ips` | `9F1ED5CF` | `3d9e6e624e8547a3c8062c05000a04afb2fb67869f9cab75a7ecf40791c871c0` |
-| `FFVI_Adv_USA_Classic_Rounds_v1.1.zip` | `CBC0A6FA` | `343441e0a716e73b25d580b9b25ac3b7af9db9e346780b09a6a3cbbe607d2afd` |
+| `FFVI_Adv_USA_Classic_Rounds_v1.1.zip` | `642A799E` | `f7f14bcc44c4b0f5864f83f82f54bf169ed984276d7813afc35de66eae001d05` |
 | Europe ROM before patching | `D15DEBA5` | `0820ee1469f2ed588319fef0c0629891bffd937b95965c31faa3e67dec0c8530` |
 | Europe ROM after patching | `35C9A323` | `d0fb21ea9b759d09fb060c68b60f9b7c1db4770246470ce2909fa9e0f6fecf7f` |
 | `FFVI_Adv_EU_Classic_Rounds_v1.1.ips` | `DCA7B5AD` | `10f4b714b10718450798c1422c53ac7d890516c68d8d5542f37b698b54ea2780` |
-| `FFVI_Adv_EU_Classic_Rounds_v1.1.zip` | `3F5EBAA1` | `27a3fa89a7841b37702231106fe51fe162e18df18331d390e2d99f1829e40a88` |
+| `FFVI_Adv_EU_Classic_Rounds_v1.1.zip` | `0351FEC7` | `6052322474b9983a6ebebc425a2ef1e8547fef9824adddd703e6b5e1c45eddd8` |
 
 ## Special thanks
 
