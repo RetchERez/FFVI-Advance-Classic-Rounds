@@ -187,3 +187,7 @@ Screenshots are from test battles set up with cheats, so the enemies and places 
 - [Final Fantasy IV Advance: Classic Rounds](https://github.com/RetchERez/FFIV-Advance-Classic-Rounds)
 - [Final Fantasy V Advance: Classic Rounds](https://github.com/RetchERez/FFV-Advance-Classic-Rounds)
 - [Final Fantasy VI Advance: Classic Rounds](https://github.com/RetchERez/FFVI-Advance-Classic-Rounds)
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
